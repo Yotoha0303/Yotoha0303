@@ -3,9 +3,9 @@
   "_note": "Automated open-source intelligence feed covering global AI trends, commercial signals, and China Mobile Ecosystem Privacy & Threat Intelligence. Maintained by Yotoha.",
   "asset": "Global Tech & Mobile Privacy Threat Intelligence Feed",
   "frequency": "daily",
-  "rows_per_run": 4,
+  "rows_per_run": 24,
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-21T04:00:00Z",
+  "updated_at": "2026-11-22T04:00:00Z",
   "schema": {
     "signal_id": "string",
     "title": "string",
@@ -19,7 +19,18 @@
   },
   "rows": [
     {
-      "signal_id": "sec_telemetry_hyperos_1795233916",
+      "signal_id": "hn_50582069",
+      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+      "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+      "source": "HackerNews",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 100,
+      "summary": "HN Score: 790 | Comments: 184",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "sec_telemetry_hyperos_1795322033",
       "title": "国产智能系统预装遥测与全局通知监听深度审计 (HyperOS/MIUI 特征)",
       "url": "https://source.android.com/docs/core/permissions/restrictions",
       "source": "AutonomousSecurityRadar",
@@ -27,10 +38,10 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 98,
       "summary": "实机取证发现底层守护进程 com.miui.daemon (MQSAS) 与 com.xiaomi.barrage 默认获取全局通知监听特权(NotificationMonitorService)，拦截微信、银行全部弹窗明文；通过用户空间 adb pm uninstall 可安全拔除并不影响基带与通讯。",
-      "as_of": "2026-11-21"
+      "as_of": "2026-11-22"
     },
     {
-      "signal_id": "sec_darknet_breach_mapping_1795233916",
+      "signal_id": "sec_darknet_breach_mapping_1795322033",
       "title": "国内地下社工库历史数据泄露图谱与金丝雀暗记反向定罪模型",
       "url": "https://haveibeenpwned.com/PwnedWebsites",
       "source": "AutonomousSecurityRadar",
@@ -38,10 +49,10 @@
       "business_signals": "Darknet Intelligence, Canary Tokens, Anti-OSINT",
       "relevance_score": 96,
       "summary": "系统解构华住会 2018 (5亿条)、微博 2020 (5.38亿条)、快递面单等地下流通数据库物理结构；提出基于数学级 k-Anonymity 零暴露本地密码探针与姓名/门牌号金丝雀暗记反向唯一归因模型。",
-      "as_of": "2026-11-21"
+      "as_of": "2026-11-22"
     },
     {
-      "signal_id": "sec_clipboard_appops_1795233916",
+      "signal_id": "sec_clipboard_appops_1795322033",
       "title": "国内 Top 17 商业应用剪切板静默读取基线与 AppOps 锁闭实证",
       "url": "https://developer.android.com/reference/android/app/AppOpsManager",
       "source": "AutonomousSecurityRadar",
@@ -49,10 +60,10 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 95,
       "summary": "抽检美团、大众点评、天猫、拼多多、网易云等应用，默认拥有 READ_CLIPBOARD: allow 权限，每次切换前台自动静默搜集剪切板口令与身份证号；通过 cmd appops set <pkg> READ_CLIPBOARD ignore 可物理免疫且不影响复制粘贴正常交互。",
-      "as_of": "2026-11-21"
+      "as_of": "2026-11-22"
     },
     {
-      "signal_id": "sec_sandbox_confinement_1795233916",
+      "signal_id": "sec_sandbox_confinement_1795322033",
       "title": "闭源商业软件零信任沙盒禁锢标准：免 Root 内核命名空间隔离实践",
       "url": "https://github.com/containers/bubblewrap",
       "source": "AutonomousSecurityRadar",
@@ -60,7 +71,216 @@
       "business_signals": "Container Security, Linux Hardening, Zero Trust",
       "relevance_score": 92,
       "summary": "针对百度网盘等专有商业闭源客户端，部署基于 Linux 非特权 Bubblewrap 的 sandbox-run 包装器，tmpfs 遮蔽宿主主目录与敏感密钥，安全穿透 Wayland/Fcitx5，实现专有应用物理封锁。",
-      "as_of": "2026-11-21"
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50589618",
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 80,
+      "summary": "HN Score: 906 | Comments: 766",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50591853",
+      "title": "Inkling-2-Mini in 5.4 GB Memory",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 80,
+      "summary": "HN Score: 399 | Comments: 100",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50588982",
+      "title": "Detonating a pile of lead azide",
+      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 80,
+      "summary": "HN Score: 569 | Comments: 370",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_3_1795322041",
+      "title": "Claude宣称攻克黎曼猜想数小时后，斯坦福数学家公布纯人类证明",
+      "url": "https://www.36kr.com/newsflashes/4080260946875269",
+      "source": "CommercialNewsflash",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 75,
+      "summary": "北京时间11月22日，据科技媒体The Decoder报道，围绕数学界最著名的未解难题之一——黎曼猜想，一场人工智能与人类数学家的“证明竞赛”正在上演。Anthropic数学家莱文特·阿尔佩格（Levent Alpge）宣布，他与Claude合作找到了广义黎曼猜想的证明。仅数小时后，斯坦福大学研究人员也公开了一份完全由人类独立完成的竞争性证明草稿。 不过，两...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_5_1795322041",
+      "title": "国家中医药管理局认证中心：未与任何大模型企业合作 亦未开展测评",
+      "url": "https://www.36kr.com/newsflashes/4080259398587267",
+      "source": "CommercialNewsflash",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 75,
+      "summary": "国家中医药管理局中医师资格认证中心（以下简称“中心”）就近期部分人工智能大模型产品及其运营、推广主体宣称其大模型经过了中医类别医师资格考试试题测试等事宜，特声明如下：一、中心从未公开历年真题。中心从未以任何形式向社会公开、发布或出售中医类别医师资格考试历年试题（含真题、原题）、参考答案及相关考试资料，亦未授权任何单位或个人公开、发布、销售。市场上以“历年真题...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_0_1795322041",
+      "title": "脑机接口报告：全球企业增至1175家 中国三大城市群集聚190余家",
+      "url": "https://www.36kr.com/newsflashes/4080282379195270",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Monetization & SaaS",
+      "relevance_score": 70,
+      "summary": "2026脑机接口大会发布《脑机接口创新发展研究报告（2026）》。《报告》指出，脑机接口产业在2026年取得了新进展，全球企业数量从原有的800多家增长到了1175家，市场变现主要来自两个领域：一是科研，二是医疗。目前中国脑机接口产业集聚在三大城市群，分别为京津冀、长三角和粤港澳。这三大城市群，分布着190多家脑机接口企业，占全国的77.4%。前五大省市分别...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50583028",
+      "title": "Getting the mind to steer the body to steer you",
+      "url": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 69,
+      "summary": "HN Score: 198 | Comments: 65",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50594911",
+      "title": "Sandwich Simulator",
+      "url": "https://stulle.app/",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 58,
+      "summary": "HN Score: 87 | Comments: 41",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50595168",
+      "title": "Leonida – PC Recompilation of the Xbox Version of GTA 6",
+      "url": "https://github.com/ItsNotRexed/Leonida",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 58,
+      "summary": "HN Score: 83 | Comments: 45",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50594132",
+      "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
+      "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 58,
+      "summary": "HN Score: 85 | Comments: 9",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50595554",
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 55,
+      "summary": "HN Score: 54 | Comments: 18",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_1_1795322041",
+      "title": "利比亚输油管道遭武装组织封锁 损失超3070万美元",
+      "url": "https://www.36kr.com/newsflashes/4080277011387528",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "利比亚国家石油公司（NOC）称，武装组织封锁哈马达输油管道，造成损失超过3070万美元。这条管道连接哈马达油田与该国最大的扎维耶炼油厂。 该公司表示：“武装组织强行关停哈马达输油管道，封锁时长超20天，已经造成巨额经济损失与产量下滑。”数据显示，原油减产总量302778桶，价值超3070万美元。利比亚国家石油公司指出，管道关停后原油日均损失14418桶，对应...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_2_1795322041",
+      "title": "美方拟禁止中国电信运营商直接获取美国互联网电话号码资源 商务部回应",
+      "url": "https://www.36kr.com/newsflashes/4080261689234307",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "据商务部网站消息，商务部新闻发言人就美国联邦通信委员会拟禁止中国电信运营商直接获取美国互联网电话号码资源答记者问。问：美东时间11月19日，美国联邦通信委员会（FCC）投票通过有关规则，拟禁止中国电信、中国联通、中国移动等被列入“覆盖清单”的电信运营商直接获取美国互联网电话号码资源。请问商务部对此有何评论？答：我们注意到有关情况。美国联邦通信委员会滥用监管权...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_4_1795322041",
+      "title": "特斯拉在美推出FSDv 15",
+      "url": "https://www.36kr.com/newsflashes/4080259882324871",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "特斯拉宣布在美国市场推出FSD v15，目前已向早期体验计划（EAP）成员推送首批版本。官方宣称，本次更新对安全关键场景的处理能力提升了 25 倍。本次更新还带来了“Tesla Reality View”全新可视化界面，车机屏幕上可显示摄像头画面叠加 FSD 行驶规划，支持全屏显示、地图或分屏视图，也可以选择使用安静模式。",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_6_1795322041",
+      "title": "2026年度领航级智能工厂培育名单公布 陕西1家工厂入选",
+      "url": "https://www.36kr.com/newsflashes/4080211428348806",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "近日，工业和信息化部等六部门印发2026年度领航级智能工厂培育名单。经省级有关部门推荐、专家评审、实地核查、现场答辩、网上公示等程序，全国共34家工厂入选。陕西省有1家上榜，为中航西安飞机工业集团股份有限公司的“大型飞机柔性协同高性能制造智能工厂”。中航西飞是国家大型航空装备研制生产基地、大中型民用飞机核心机体部件供应商，具备产品研发、制造、试验试飞、维修保...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_7_1795322041",
+      "title": "全国秋冬种进入尾声 主产区积极应对超强厄尔尼诺影响",
+      "url": "https://www.36kr.com/newsflashes/4080209929016455",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "现在，全国秋冬种进入尾声，主产区因地制宜开展冬季田管，为来年丰收夯实基础。农业农村部最新农情调度显示，目前冬油菜播种已基本结束。湖南今年在18个县开展油菜新品种展示示范，同时大力推广机械化播种、移栽等技术，全省油菜机械直播面积达769万亩。河南农业部门提前印发麦播技术、病虫害防控、品种选用等指导文件，细化晚播小麦防灾减灾、肥水管理等配套技术方案，给农户提供清...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_8_1795322041",
+      "title": "澳大利亚房屋拍卖数量减少，清盘率小幅上升",
+      "url": "https://www.36kr.com/newsflashes/4080209429058693",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "澳大利亚房产拍卖成交率小幅回升，但入市房源持续减少，楼市仍处在下行周期。房产研究机构 Cotality 数据显示，本周各大首府城市初步综合拍卖成交率升至 46.9%，较前一周上升 2.9 个百分点。Cotality 研究主管蒂姆・劳利斯周日表示：“虽然成交率有所上涨，但这是今春以来第二低的初步数据，仍低于春季均值 50.1% 和冬季均值 52.3%。”",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "flash_9_1795322041",
+      "title": "韩国悬赏重金查处高考作弊者",
+      "url": "https://www.36kr.com/newsflashes/4080208942650248",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "韩国总统李在明21日说，今年韩国大学修学能力考试，也就是高考当中，作弊行为的举报者可获得1亿韩元（约50万元人民币）奖金。李在明在社交媒体写道，举报者每举报一起作弊，可获得1亿韩元。此外，作弊者如果主动承认作弊，并举报其他作弊者，不仅可从轻处罚，同样也能获得奖金。李在明说，高考作弊“是与公职人员腐败同等严重的犯罪行为”，是对数十万其他考生多年努力成果的“盗窃...",
+      "as_of": "2026-11-22"
+    },
+    {
+      "signal_id": "hn_50596133",
+      "title": "Toyota, Nissan, and Honda to Standardize Parts to Lower Costs",
+      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 50,
+      "summary": "HN Score: 8 | Comments: 1",
+      "as_of": "2026-11-22"
     }
   ]
 }
