@@ -3,9 +3,9 @@
   "_note": "Automated open-source intelligence feed covering global AI trends, commercial signals, and China Mobile Ecosystem Privacy & Threat Intelligence. Maintained by Yotoha.",
   "asset": "Global Tech & Mobile Privacy Threat Intelligence Feed",
   "frequency": "daily",
-  "rows_per_run": 14,
+  "rows_per_run": 24,
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-23T04:00:00Z",
+  "updated_at": "2026-11-24T04:00:00Z",
   "schema": {
     "signal_id": "string",
     "title": "string",
@@ -19,18 +19,40 @@
   },
   "rows": [
     {
-      "signal_id": "hn_50603845",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "signal_id": "flash_8_1795492925",
+      "title": "工信部：前三季度重点平台智能眼镜销售额同比增长1.1倍，具身智能机器人销售额同比增长22.6%",
+      "url": "https://www.36kr.com/newsflashes/4083175473681285",
+      "source": "CommercialNewsflash",
+      "category": "Mobile OS & Privacy Security",
+      "business_signals": "Privacy & Security, AI & Agents",
+      "relevance_score": 100,
+      "summary": "36氪获悉，据中国互联网络信息中心调查数据，目前我国生成式人工智能产品应用普及率已超50%。智能终端加快市场化应用。三季度，国内超20款人工智能手机和电脑新品集中发布，旗舰智能终端具备端侧自主执行任务能力，从“被动响应”转向“主动服务”。相关数据显示，前三季度，重点平台智能眼镜销售额同比增长1.1倍，具身智能机器人销售额同比增长22.6%。产业生态日趋繁荣、...",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_9_1795492925",
+      "title": "工信部：前三季度，数字产业实现收入32.41万亿元，同比增长14.8%",
+      "url": "https://www.36kr.com/newsflashes/4083174566466437",
+      "source": "CommercialNewsflash",
+      "category": "Mobile OS & Privacy Security",
+      "business_signals": "Privacy & Security, Monetization & SaaS",
+      "relevance_score": 100,
+      "summary": "36氪获悉，据工信部消息，前三季度，我国数字产业整体延续向优向好发展态势，收入增速加快，盈利水平持续提升，电子产品对外出口延续强劲增势，人工智能创新迭代提速，智能终端产品密集发布，产业新动能加速积蓄，为稳定经济增长、培育发展新质生产力、赋能千行百业数智转型提供有力支撑。发展质效持续提升。前三季度，数字产业实现收入32.41万亿元，同比增长14.8%，增速较上...",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "hn_50615308",
+      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "source": "HackerNews",
       "category": "AI & Frontier Models",
       "business_signals": "AI & Agents",
       "relevance_score": 100,
-      "summary": "HN Score: 329 | Comments: 139",
-      "as_of": "2026-11-23"
+      "summary": "HN Score: 1325 | Comments: 737",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "sec_telemetry_hyperos_1795407216",
+      "signal_id": "sec_telemetry_hyperos_1795492919",
       "title": "国产智能系统预装遥测与全局通知监听深度审计 (HyperOS/MIUI 特征)",
       "url": "https://source.android.com/docs/core/permissions/restrictions",
       "source": "AutonomousSecurityRadar",
@@ -38,10 +60,10 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 98,
       "summary": "实机取证发现底层守护进程 com.miui.daemon (MQSAS) 与 com.xiaomi.barrage 默认获取全局通知监听特权(NotificationMonitorService)，拦截微信、银行全部弹窗明文；通过用户空间 adb pm uninstall 可安全拔除并不影响基带与通讯。",
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "sec_darknet_breach_mapping_1795407216",
+      "signal_id": "sec_darknet_breach_mapping_1795492919",
       "title": "国内地下社工库历史数据泄露图谱与金丝雀暗记反向定罪模型",
       "url": "https://haveibeenpwned.com/PwnedWebsites",
       "source": "AutonomousSecurityRadar",
@@ -49,10 +71,10 @@
       "business_signals": "Darknet Intelligence, Canary Tokens, Anti-OSINT",
       "relevance_score": 96,
       "summary": "系统解构华住会 2018 (5亿条)、微博 2020 (5.38亿条)、快递面单等地下流通数据库物理结构；提出基于数学级 k-Anonymity 零暴露本地密码探针与姓名/门牌号金丝雀暗记反向唯一归因模型。",
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "sec_clipboard_appops_1795407216",
+      "signal_id": "sec_clipboard_appops_1795492919",
       "title": "国内 Top 17 商业应用剪切板静默读取基线与 AppOps 锁闭实证",
       "url": "https://developer.android.com/reference/android/app/AppOpsManager",
       "source": "AutonomousSecurityRadar",
@@ -60,10 +82,32 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 95,
       "summary": "抽检美团、大众点评、天猫、拼多多、网易云等应用，默认拥有 READ_CLIPBOARD: allow 权限，每次切换前台自动静默搜集剪切板口令与身份证号；通过 cmd appops set <pkg> READ_CLIPBOARD ignore 可物理免疫且不影响复制粘贴正常交互。",
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "sec_sandbox_confinement_1795407216",
+      "signal_id": "flash_1_1795492925",
+      "title": "蚂蚁OceanBase：AI与全球化成为新增长点，2026年海外营收同比增长超100%",
+      "url": "https://www.36kr.com/newsflashes/4083221385450630",
+      "source": "CommercialNewsflash",
+      "category": "AI Commercialization",
+      "business_signals": "AI & Agents, Monetization & SaaS",
+      "relevance_score": 95,
+      "summary": "36氪获悉，11月24日，蚂蚁OceanBase在北京举办AI数据大会，并披露2026年经营进展。2026年，随着向AI数据平台迈进，OceanBase继续保持强劲增长，近五年营收复合增长率超过60%。具体来看，OceanBase AI业务营收超过1亿元，位居国内独立厂商前列；海外营收占比突破15%，同比增长超过100%；海外客户数增长300%；专有云业务中...",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "hn_50611576",
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "source": "HackerNews",
+      "category": "Hardware & Infrastructure",
+      "business_signals": "Hardware & Compute",
+      "relevance_score": 95,
+      "summary": "HN Score: 2263 | Comments: 3289",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "sec_sandbox_confinement_1795492919",
       "title": "闭源商业软件零信任沙盒禁锢标准：免 Root 内核命名空间隔离实践",
       "url": "https://github.com/containers/bubblewrap",
       "source": "AutonomousSecurityRadar",
@@ -71,106 +115,172 @@
       "business_signals": "Container Security, Linux Hardening, Zero Trust",
       "relevance_score": 92,
       "summary": "针对百度网盘等专有商业闭源客户端，部署基于 Linux 非特权 Bubblewrap 的 sandbox-run 包装器，tmpfs 遮蔽宿主主目录与敏感密钥，安全穿透 Wayland/Fcitx5，实现专有应用物理封锁。",
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50604988",
-      "title": "GL.iNet Security Notice 2026-11-20",
-      "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+      "signal_id": "hn_50619103",
+      "title": "GPUI is getting its own repository",
+      "url": "https://github.com/zed-industries/gpui",
       "source": "HackerNews",
+      "category": "Hardware & Infrastructure",
+      "business_signals": "Hardware & Compute",
+      "relevance_score": 82,
+      "summary": "HN Score: 173 | Comments: 60",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_7_1795492925",
+      "title": "工信部：截至9月底，我国智能算力规模达2592EFLOPS，同比增长146%",
+      "url": "https://www.36kr.com/newsflashes/4083176083788931",
+      "source": "CommercialNewsflash",
       "category": "Mobile OS & Privacy Security",
       "business_signals": "Privacy & Security",
-      "relevance_score": 92,
-      "summary": "HN Score: 127 | Comments: 57",
-      "as_of": "2026-11-23"
+      "relevance_score": 80,
+      "summary": "36氪获悉，据工信部消息，截至9月底，已建成5G基站525.4万座，其中5GRedCap基站数达290.9万个，5G-A网络覆盖逐步推进，千兆光网10GPON端口达3340万个，万兆光网在小区、工厂、园区等场景实现试点部署。算力基础设施加快布局。截至9月底，我国智能算力规模达2592EFLOPS，同比增长146%，有力支撑人工智能产业发展。融合应用不断拓展。...",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50602843",
-      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "signal_id": "hn_50614249",
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
       "relevance_score": 80,
-      "summary": "HN Score: 402 | Comments: 198",
-      "as_of": "2026-11-23"
+      "summary": "HN Score: 1561 | Comments: 370",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50606192",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
+      "signal_id": "hn_50617499",
+      "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+      "url": "https://arm.jonpalmisc.com/",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 70,
-      "summary": "HN Score: 206 | Comments: 35",
-      "as_of": "2026-11-23"
+      "relevance_score": 80,
+      "summary": "HN Score: 914 | Comments: 212",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50603589",
-      "title": "A miniature San Francisco with live buses, planes and boats",
-      "url": "https://smallsf.com/",
+      "signal_id": "hn_50620349",
+      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+      "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 68,
-      "summary": "HN Score: 182 | Comments: 80",
-      "as_of": "2026-11-23"
+      "relevance_score": 78,
+      "summary": "HN Score: 280 | Comments: 138",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50547698",
-      "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-      "url": "https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527",
+      "signal_id": "hn_50620721",
+      "title": "Freeing the iPod Nano 5G",
+      "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
+      "source": "HackerNews",
+      "category": "Venture & Investment",
+      "business_signals": "Venture Capital",
+      "relevance_score": 76,
+      "summary": "HN Score: 61 | Comments: 8",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "hn_50619207",
+      "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
+      "url": "https://www.bored.com/",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 64,
-      "summary": "HN Score: 148 | Comments: 17",
-      "as_of": "2026-11-23"
+      "relevance_score": 65,
+      "summary": "HN Score: 151 | Comments: 33",
+      "as_of": "2026-11-24"
     },
     {
-      "signal_id": "hn_50598441",
-      "title": "Masullo on the Riemann Hypothesis",
-      "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 59,
-      "summary": "HN Score: 98 | Comments: 31",
-      "as_of": "2026-11-23"
-    },
-    {
-      "signal_id": "hn_50604472",
-      "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-      "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 58,
-      "summary": "HN Score: 83 | Comments: 15",
-      "as_of": "2026-11-23"
-    },
-    {
-      "signal_id": "hn_50604123",
-      "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-      "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 57,
-      "summary": "HN Score: 74 | Comments: 21",
-      "as_of": "2026-11-23"
-    },
-    {
-      "signal_id": "hn_50560563",
-      "title": "The Unlicensed Gospel: Wisdom Tree's Bible Games on the Game Boy",
-      "url": "https://www.gameboymuseum.com/single-post/the-unlicensed-gospel-wisdom-tree-s-bible-games-on-the-game-boy",
+      "signal_id": "hn_50620831",
+      "title": "The search for a top dark matter candidate",
+      "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
       "relevance_score": 52,
-      "summary": "HN Score: 23 | Comments: 4",
-      "as_of": "2026-11-23"
+      "summary": "HN Score: 26 | Comments: 6",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "hn_50582698",
+      "title": "How photos were transmitted by wire in the 1930s (2024)",
+      "url": "https://kottke.org/24/03/how-photos-were-transmitted-by-wire-in-the-1930s",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 51,
+      "summary": "HN Score: 16 | Comments: 1",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_0_1795492925",
+      "title": "主动ETF半天成交逾20亿元",
+      "url": "https://www.36kr.com/newsflashes/4083223449883784",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "根据Wind统计，截至11月24日午盘，18只主动ETF有14只实现上涨，大盘成长主动ETF摩根等3只产品涨幅超1%。18只产品累计成交金额逾20亿元。（证券时报）",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_2_1795492925",
+      "title": "半日主力资金加仓机械设备、汽车板块，抛售通信板块",
+      "url": "https://www.36kr.com/newsflashes/4083214308922504",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "主力资金早间净流入机械设备、汽车、传媒、家用电器等板块，净流出通信、电子、有色金属等板块。具体到个股来看，工业富联、东山精密、华胜天成获净流入26.4亿元、13.46亿元、7.44亿元。净流出方面，新易盛、中际旭创、源杰科技遭抛售32.39亿元、27.87亿元、7.9亿元。（第一财经）",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_3_1795492925",
+      "title": "太古：仍是国泰航空最大股东，无意进一步减持",
+      "url": "https://www.36kr.com/newsflashes/4083210451326089",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "36氪获悉，11月23日晚，太古股份公司公告，拟以配售价14.23港元配售国泰航空约2.53亿股股份，占国泰已发行股份总数约4.15%，预期配售所得款项净额约35.75亿港元，拟用作一般营运资金用途。对此，太古发言人表示，是次配售是公司资本配置策略的一部分，对太古与国泰航空均有利，而太古仍然是国泰航空的最大股东；太古把握当前市场环境，借此强化资产负债表及提升...",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_4_1795492925",
+      "title": "A股三大指数午间休盘集体上涨，机器人概念爆发",
+      "url": "https://www.36kr.com/newsflashes/4083206936712320",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "36氪获悉，A股三大指数午间休盘集体上涨，沪指涨0.47%，深成指涨0.92%，创业板指涨1.9%；机器人概念爆发，安培龙、横河精密、福莱新材等涨停；算力、半导体板块领涨，华虹宏力涨超8%，天孚通信、盛科通信涨超7%，寒武纪、中际旭创涨超4%；贵金属、油气板块跌幅居前，盛达资源、赤峰黄金跌超4%，中国石油、中国石化跌超2%。",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_5_1795492925",
+      "title": "安恒信息在雄安成立信息技术公司，注册资本1100万",
+      "url": "https://www.36kr.com/newsflashes/4083190994179209",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "36氪获悉，天眼查App显示，近日，安恒（雄安）信息技术有限公司成立，法定代表人为陈思宇，注册资本1100万元人民币，经营范围包括网络与信息安全软件开发、信息安全设备制造、信息安全设备销售等。股东信息显示，该公司由杭州安恒信息技术股份有限公司全资持股。",
+      "as_of": "2026-11-24"
+    },
+    {
+      "signal_id": "flash_6_1795492925",
+      "title": "沪深两市成交额突破1万亿",
+      "url": "https://www.36kr.com/newsflashes/4083176486589317",
+      "source": "CommercialNewsflash",
+      "category": "General Tech & Market",
+      "business_signals": "Industry Dynamics",
+      "relevance_score": 50,
+      "summary": "36氪获悉，沪深两市成交额突破1万亿，较上一日此时放量超2300亿。",
+      "as_of": "2026-11-24"
     }
   ]
 }
