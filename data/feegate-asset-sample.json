@@ -5,7 +5,7 @@
   "frequency": "daily",
   "rows_per_run": 24,
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-25T03:00:00Z",
+  "updated_at": "2026-11-28T09:00:00Z",
   "schema": {
     "signal_id": "string",
     "title": "string",
@@ -19,29 +19,18 @@
   },
   "rows": [
     {
-      "signal_id": "hn_50633922",
-      "title": "Ternary Bonsai 2.5 27B",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
+      "signal_id": "hn_50672565",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "source": "HackerNews",
       "category": "AI & Frontier Models",
       "business_signals": "AI & Agents",
       "relevance_score": 100,
-      "summary": "HN Score: 358 | Comments: 121",
-      "as_of": "2026-11-25"
+      "summary": "HN Score: 368 | Comments: 142",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50630594",
-      "title": "Active intrusion campaign against Check Point security management servers",
-      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-      "source": "HackerNews",
-      "category": "Mobile OS & Privacy Security",
-      "business_signals": "Privacy & Security, AI & Agents",
-      "relevance_score": 100,
-      "summary": "HN Score: 269 | Comments: 135",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "sec_telemetry_hyperos_1795575591",
+      "signal_id": "sec_telemetry_hyperos_1795857131",
       "title": "国产智能系统预装遥测与全局通知监听深度审计 (HyperOS/MIUI 特征)",
       "url": "https://source.android.com/docs/core/permissions/restrictions",
       "source": "AutonomousSecurityRadar",
@@ -49,10 +38,10 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 98,
       "summary": "实机取证发现底层守护进程 com.miui.daemon (MQSAS) 与 com.xiaomi.barrage 默认获取全局通知监听特权(NotificationMonitorService)，拦截微信、银行全部弹窗明文；通过用户空间 adb pm uninstall 可安全拔除并不影响基带与通讯。",
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "sec_darknet_breach_mapping_1795575591",
+      "signal_id": "sec_darknet_breach_mapping_1795857131",
       "title": "国内地下社工库历史数据泄露图谱与金丝雀暗记反向定罪模型",
       "url": "https://haveibeenpwned.com/PwnedWebsites",
       "source": "AutonomousSecurityRadar",
@@ -60,10 +49,10 @@
       "business_signals": "Darknet Intelligence, Canary Tokens, Anti-OSINT",
       "relevance_score": 96,
       "summary": "系统解构华住会 2018 (5亿条)、微博 2020 (5.38亿条)、快递面单等地下流通数据库物理结构；提出基于数学级 k-Anonymity 零暴露本地密码探针与姓名/门牌号金丝雀暗记反向唯一归因模型。",
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "sec_clipboard_appops_1795575591",
+      "signal_id": "sec_clipboard_appops_1795857131",
       "title": "国内 Top 17 商业应用剪切板静默读取基线与 AppOps 锁闭实证",
       "url": "https://developer.android.com/reference/android/app/AppOpsManager",
       "source": "AutonomousSecurityRadar",
@@ -71,21 +60,10 @@
       "business_signals": "Privacy Defense, Threat Intel, Domestic OS Compliance",
       "relevance_score": 95,
       "summary": "抽检美团、大众点评、天猫、拼多多、网易云等应用，默认拥有 READ_CLIPBOARD: allow 权限，每次切换前台自动静默搜集剪切板口令与身份证号；通过 cmd appops set <pkg> READ_CLIPBOARD ignore 可物理免疫且不影响复制粘贴正常交互。",
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50634658",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "source": "HackerNews",
-      "category": "AI & Frontier Models",
-      "business_signals": "AI & Agents",
-      "relevance_score": 93,
-      "summary": "HN Score: 182 | Comments: 54",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "sec_sandbox_confinement_1795575591",
+      "signal_id": "sec_sandbox_confinement_1795857131",
       "title": "闭源商业软件零信任沙盒禁锢标准：免 Root 内核命名空间隔离实践",
       "url": "https://github.com/containers/bubblewrap",
       "source": "AutonomousSecurityRadar",
@@ -93,194 +71,216 @@
       "business_signals": "Container Security, Linux Hardening, Zero Trust",
       "relevance_score": 92,
       "summary": "针对百度网盘等专有商业闭源客户端，部署基于 Linux 非特权 Bubblewrap 的 sandbox-run 包装器，tmpfs 遮蔽宿主主目录与敏感密钥，安全穿透 Wayland/Fcitx5，实现专有应用物理封锁。",
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50598555",
-      "title": "The Spray Bottle",
-      "url": "https://mechanical-pencil.com/products/spray-bottle",
+      "signal_id": "flash_5_1795857132",
+      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
+      "url": "https://www.36kr.com/newsflashes/4089093439715968",
+      "source": "CommercialNewsflash",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents, Hardware & Compute",
+      "relevance_score": 90,
+      "summary": "马斯克表示，谷歌已表示有兴趣从SpaceX租用更多算力。用于高带宽训练、大规模连续算力集群的租赁价格正在上涨，部分时段涨幅十分明显；而小规模算力（约 5000 块 GPU 以内）的价格则在走低。整体来看，SpaceX 算力业务的单 GPU 平均租赁价格呈上行趋势。”此前，马斯克近已在SpaceX内部向员工摊牌：公司自家的AI模型开发落后于竞争对手，与其拿GP...",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "hn_50632052",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "source": "HackerNews",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 83,
+      "summary": "HN Score: 88 | Comments: 8",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "hn_50657346",
+      "title": "The Balatro Timeline",
+      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
       "relevance_score": 80,
-      "summary": "HN Score: 375 | Comments: 97",
-      "as_of": "2026-11-25"
+      "summary": "HN Score: 334 | Comments: 72",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_4_1795575600",
-      "title": "1-10月我国全行业对外直接投资9411.3亿元人民币，同比下降8.9%",
-      "url": "https://www.36kr.com/newsflashes/4084559452825990",
+      "signal_id": "hn_50643158",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 80,
+      "summary": "HN Score: 437 | Comments: 277",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "hn_50668145",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 80,
+      "summary": "HN Score: 516 | Comments: 269",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "hn_50669765",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 79,
+      "summary": "HN Score: 299 | Comments: 95",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "hn_50674218",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "HackerNews",
+      "category": "General Tech & Market",
+      "business_signals": "General Tech",
+      "relevance_score": 76,
+      "summary": "HN Score: 261 | Comments: 56",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "flash_0_1795857132",
+      "title": "鑫科材料：XKC70385产品研发取得关键阶段性突破",
+      "url": "https://www.36kr.com/newsflashes/4089017756629633",
+      "source": "CommercialNewsflash",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 75,
+      "summary": "36氪获悉，据鑫科材料消息，面向AI算力中心与新能源汽车行业对高端连接器用高强高导、抗应力松弛、无铍环保材料的迫切需求，公司成功开发出具有自主知识产权的铜镍硅钴系合金XKC70385，并获授权发明专利“一种高强度耐高温铜合金带材及其在AI算力中心的应用”。",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "flash_3_1795857132",
+      "title": "《AIGC内容生产行业自律公约》发布",
+      "url": "https://www.36kr.com/newsflashes/4089015464737153",
+      "source": "CommercialNewsflash",
+      "category": "AI & Frontier Models",
+      "business_signals": "AI & Agents",
+      "relevance_score": 75,
+      "summary": "在2026中国文化产业发展大会上，《AIGC内容生产行业自律公约》正式发布。《公约》引导市场主体在拥抱技术创新的同时，坚守价值导向，严守版权保护底线，厘清人机创作边界，防范技术滥用风险。中国民营文化产业商会会长吴建荣表示，在积极拥抱AI技术的同时，我们也需要推动相关法律法规和行业规范的完善，进一步明确原创作品的知识产权归属、使用边界及利益分配机制，让原创者的...",
+      "as_of": "2026-11-28"
+    },
+    {
+      "signal_id": "flash_7_1795857132",
+      "title": "中信证券：AH两地上市公司数量或仍将快速提升",
+      "url": "https://www.36kr.com/newsflashes/4088985656916613",
       "source": "CommercialNewsflash",
       "category": "Venture & Investment",
       "business_signals": "Venture Capital",
       "relevance_score": 70,
-      "summary": "36氪获悉，据商务部、外汇局统计，2026年1-10月，我国全行业对外直接投资9411.3亿元人民币，同比下降8.9%（以美元计为1375.5亿美元，下降4.7%）。其中，我国境内投资者共对全球149个国家和地区的9635家境外企业进行了非金融类直接投资，累计投资7576.7亿元人民币，下降13.2%（以美元计为1107.4亿美元，下降9.2%）。",
-      "as_of": "2026-11-25"
+      "summary": "36氪获悉，中信证券发文称，AH两地上市公司的数量呈现提升趋势，且2025年开始有加速特征，主要系2025年开始A2H上市显著增加，截至2026年10月31日，两地上市公司数量已达200家以上。展望来看，截至2026年11月8日，仍处于申报港股IPO的项目中有约1/3为A2H项目，故A2H上市仍处于火热状态，AH两地上市公司数量或仍将快速提升。",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_5_1795575600",
-      "title": "“原子芯光”完成超亿元天使轮融资",
-      "url": "https://www.36kr.com/newsflashes/4084551332096392",
-      "source": "CommercialNewsflash",
-      "category": "Venture & Investment",
-      "business_signals": "Venture Capital",
-      "relevance_score": 70,
-      "summary": "36氪获悉，近日，中性原子量子计算企业“原子芯光”宣布完成超亿元天使轮融资。本轮融资由联想之星、上海未来产业基金联合领投，北京中关村资本、金雨茂物、嘉铭浩春、硅港汇科等机构共同投资。资金将主要用于中性原子量子处理器（QPU）与光量子互联（QLink）技术迭代、量子计算一体机产品化推进及核心团队建设。",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "flash_7_1795575600",
-      "title": "“迈塔兰斯”完成约超亿元A++轮融资",
-      "url": "https://www.36kr.com/newsflashes/4084547731729028",
-      "source": "CommercialNewsflash",
-      "category": "Venture & Investment",
-      "business_signals": "Venture Capital",
-      "relevance_score": 70,
-      "summary": "36氪获悉，超表面光学企业“迈塔兰斯”近日完成约超亿元A++轮融资，投资方为谷雨嘉禾、深圳知真投资、汇芯投资、江苏金桥基金、宁创投。本轮资金将主要用于前沿方向的研发，包括光计算业务的产品开发，以及光通信相关产品的开发。",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "flash_8_1795575600",
-      "title": "韩国公布稳定币规则草案，或将放宽ICO禁令",
-      "url": "https://www.36kr.com/newsflashes/4084542484572808",
-      "source": "CommercialNewsflash",
-      "category": "Venture & Investment",
-      "business_signals": "Venture Capital",
-      "relevance_score": 70,
-      "summary": "韩国金融监管机构公布了一项规则草案，拟允许本土银行发行稳定币。此举或将为放宽一项已实施九年的禁令——即禁止通过首次代币发行（ICO）进行融资——铺平道路。韩国金融委员会（FSC）表示，计划针对数字资产出台相关立法，旨在提升市场透明度并增强投资者信心。该立法尚需通过韩国国会审议。由本土银行控股（持有多数股权）的财团将被允许发行稳定币。监管机构也在探索如何让金融...",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "hn_50637220",
-      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "signal_id": "hn_50666724",
+      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 65,
-      "summary": "HN Score: 150 | Comments: 42",
-      "as_of": "2026-11-25"
+      "relevance_score": 55,
+      "summary": "HN Score: 53 | Comments: 7",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50625265",
-      "title": "Gödel Enigma",
-      "url": "https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description",
+      "signal_id": "hn_50674452",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 59,
-      "summary": "HN Score: 97 | Comments: 33",
-      "as_of": "2026-11-25"
+      "relevance_score": 55,
+      "summary": "HN Score: 59 | Comments: 22",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50609483",
-      "title": "Calculate how many mesh radio nodes your city needs",
-      "url": "https://meshcoveragecalculator.lalala.ing/",
+      "signal_id": "hn_50650253",
+      "title": "Sydney Fire Ant Infestation",
+      "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
       "source": "HackerNews",
       "category": "General Tech & Market",
       "business_signals": "General Tech",
-      "relevance_score": 58,
-      "summary": "HN Score: 86 | Comments: 13",
-      "as_of": "2026-11-25"
+      "relevance_score": 55,
+      "summary": "HN Score: 58 | Comments: 31",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "hn_50637056",
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 57,
-      "summary": "HN Score: 71 | Comments: 10",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "hn_50634426",
-      "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-      "url": "https://news.ycombinator.com/item?id=50634426",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 57,
-      "summary": "HN Score: 72 | Comments: 57",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "hn_50636925",
-      "title": "Here in the World: Letters of Albert Camus, 1944–1959",
-      "url": "https://literaryreview.co.uk/here-in-the-world",
-      "source": "HackerNews",
-      "category": "General Tech & Market",
-      "business_signals": "General Tech",
-      "relevance_score": 52,
-      "summary": "HN Score: 27 | Comments: 2",
-      "as_of": "2026-11-25"
-    },
-    {
-      "signal_id": "flash_0_1795575600",
-      "title": "碳酸锂连续主力合约日内跌8%",
-      "url": "https://www.36kr.com/newsflashes/4084586398067081",
+      "signal_id": "flash_1_1795857132",
+      "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+      "url": "https://www.36kr.com/newsflashes/4089184711031171",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，碳酸锂连续主力合约日内跌8%，现报82660.00元。",
-      "as_of": "2026-11-25"
+      "summary": "神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙，并完成人员轮换。（央视新闻）",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_1_1795575600",
-      "title": "钛能化学：公司暂无钠离子电池相关产品",
-      "url": "https://www.36kr.com/newsflashes/4084577210427781",
+      "signal_id": "flash_2_1795857132",
+      "title": "神舟二十三号和神舟二十四号航天员在轨交接仪式开始",
+      "url": "https://www.36kr.com/newsflashes/4089173120055941",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，钛能化学在互动平台表示，公司暂无钠离子电池相关产品。",
-      "as_of": "2026-11-25"
+      "summary": "神舟二十三号和神舟二十四号航天员在轨交接仪式开始。（新华社）",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_2_1795575600",
-      "title": "英唐智控：公司车载DDIC/TDDI产品已取得境内外多个仪表屏、中控屏项目定点",
-      "url": "https://www.36kr.com/newsflashes/4084576247245191",
+      "signal_id": "flash_4_1795857132",
+      "title": "美团：中餐申遗在即，2026年黑珍珠境外榜覆盖7城135家餐厅",
+      "url": "https://www.36kr.com/newsflashes/4089152606435974",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，英唐智控在互动平台表示，公司车载DDIC/TDDI产品已取得境内外多个仪表屏、中控屏项目定点，例如已交付至国内车企的8.4寸项目、海外客户的12.3寸、21.6寸等项目。此外，公司与多家汽车OEM厂商及Tier1（一级供应商）建立了良好的合作关系，多个项目在持续推进过程中。",
-      "as_of": "2026-11-25"
+      "summary": "11月27日，美团官微表示，中餐申遗之际，美团邀请“一带一路”记者团走进黑珍珠餐厅，向各国记者展示中国地方风味与厨师手艺。2026年，黑珍珠境外榜覆盖7城135家餐厅、35个菜系，餐厅数量同比增长18.4%。11月30日至12月5日，联合国教科文组织第21届非遗大会将在福建厦门举办。大会有望见证“中餐——中国人关于食物烹饪及享用的知识和实践”项目首次列入非遗...",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_3_1795575600",
-      "title": "意华股份：公司高速线束模组业务正常运营中",
-      "url": "https://www.36kr.com/newsflashes/4084575603993216",
+      "signal_id": "flash_6_1795857132",
+      "title": "崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
+      "url": "https://www.36kr.com/newsflashes/4088986705181062",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，意华股份在互动平台表示，公司高速线束模组业务正常运营中。",
-      "as_of": "2026-11-25"
+      "summary": "36氪获悉，乘联分会崔东树发文称，2026年1-10月汽车生产2641万台，同比降4%，收入90589亿元增1.9%，成本80809亿元增3.2%，利润2867亿元降26%，销售利润率3.2%；其中10月的汽车生产305万台，同比降8%，销售收入10154亿元降3.3%，成本9128亿元降1.3%，利润191亿元降53%，销售利润率1.9%。2026年各地大...",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_6_1795575600",
-      "title": "卫宁健康在北京成立新数智科技公司，注册资本1000万",
-      "url": "https://www.36kr.com/newsflashes/4084549867727234",
+      "signal_id": "flash_8_1795857132",
+      "title": "全球最大“人造太阳”建造又有新进展",
+      "url": "https://www.36kr.com/newsflashes/4088984540756352",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，天眼查App显示，近日，北京卫宁医数智科技有限公司成立，法定代表人为洪禹平，注册资本1000万元人民币，经营范围包括软件开发、信息系统集成服务、第一类医疗器械销售等。股东信息显示，该公司由卫宁健康科技集团股份有限公司全资持股。",
-      "as_of": "2026-11-25"
+      "summary": "国际热核聚变实验堆（ITER）组织27日发布公报说，ITER项目拟安装的9个托卡马克模块中已有7个安装到位，剩下的2个模块有望在2027年完成安装。公报显示，第7个模块的安装于25日至26日完成，整个过程耗时24小时。该模块约有五层楼高，计入吊装设备后总重近1400吨。托卡马克是一种利用磁约束来实现受控核聚变的环形装置。根据公报，托卡马克装置核心区的所有大型...",
+      "as_of": "2026-11-28"
     },
     {
-      "signal_id": "flash_9_1795575600",
-      "title": "恒生科技指数涨超2%",
-      "url": "https://www.36kr.com/newsflashes/4084535415171458",
+      "signal_id": "flash_9_1795857132",
+      "title": "歼-35A飞抵珠海，将首次真机进馆展出",
+      "url": "https://www.36kr.com/newsflashes/4088830794398343",
       "source": "CommercialNewsflash",
       "category": "General Tech & Market",
       "business_signals": "Industry Dynamics",
       "relevance_score": 50,
-      "summary": "36氪获悉，恒生科技指数涨超2%，哔哩哔哩涨超14%，小米涨超7%。",
-      "as_of": "2026-11-25"
+      "summary": "36氪获悉，今天（28日）上午，歼-35A飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相1号馆，面向全球观众近距离静态展示。（央视新闻）",
+      "as_of": "2026-11-28"
     }
   ]
 }
