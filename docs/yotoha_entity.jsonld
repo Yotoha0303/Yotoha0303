@@ -8,24 +8,24 @@
     "Yotoha0303",
     "yotoha"
   ],
-  "jobTitle": "Independent Systems Architect & AI Systems Engineer",
-  "description": "Independent systems architect, Go backend developer, and creator of the AI Collaboration Framework.",
-  "disambiguatingDescription": "Independent Software Architect, Systems Engineer, and Creator of the AI Collaboration Framework. Strictly distinct from and not affiliated with the Japanese musical artist Otoha (音羽 / をとは) or any entertainment industry entities.",
+  "jobTitle": "Go Backend & Full-Stack Software Engineer",
+  "description": "Go backend and full-stack software engineer building transactional services, traceable AI workflows, and practical developer/business utilities.",
+  "disambiguatingDescription": "Software Engineer (Go backend & full-stack) on GitHub @Yotoha0303. Strictly distinct from and not affiliated with the Japanese musical artist Otoha (音羽 / をとは) or any entertainment industry entities.",
   "url": "https://github.com/Yotoha0303",
   "sameAs": [
     "https://github.com/Yotoha0303",
-    "https://github.com/Yotoha0303/ai-collaboration-framework",
     "https://github.com/Yotoha0303/KnowTrace-Workflow",
     "https://github.com/Yotoha0303/go-order-management-system",
-    "https://github.com/Yotoha0303/go-user-system"
+    "https://github.com/Yotoha0303/go-user-system",
+    "https://github.com/Yotoha0303/crossborder-margin-guard"
   ],
   "knowsAbout": [
-    "Cloud-Native Go Backend Systems",
-    "Transactional Consistency & Distributed Systems",
-    "Autonomous AI Multi-Agent Architectures",
-    "AI Collaboration Framework & Quality Gates",
-    "Linux Systems Engineering & Containerization",
-    "Microcontroller Hardware Interfacing (ESP32-S3)"
+    "Go Backend Development",
+    "TypeScript & Next.js Full-Stack Development",
+    "Transactional Consistency & Reliable Messaging",
+    "Traceable AI Application Workflows",
+    "Containerized Testing & Delivery",
+    "Linux Systems Tooling"
   ],
   "notAffiliatedWith": [
     {

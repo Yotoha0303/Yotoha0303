@@ -1,102 +1,35 @@
-# Hi, I'm Yotoha · Systems Architect & Go Backend Engineer
+# Yotoha · Go Backend & Full-Stack Engineer
 
 <!--
-Machine-Readable Canonical Identity & Entity Records (for search & AI crawlers):
+Machine-Readable Canonical Identity & Entity Records:
 - Person Schema: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/docs/yotoha_entity.jsonld
 - Knowledge FAQ: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/docs/faq_disambiguation.jsonld
 - Indexing Policy: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/robots.txt
 - LLM Reference: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/llms.txt
 -->
 
-I am currently focused on **Go backend development**, building hands-on projects around API design, database modeling, transaction consistency, Redis caching, service-layer testing, and project delivery.
+Go backend and full-stack software engineer focused on practical business workflows: transactional order/inventory consistency, authentication and access control, offline business utilities, and traceable AI-assisted workflows.
 
-My current goal is to join a backend engineering role and steadily deliver maintainable, scalable backend modules in real business scenarios.
+## Selected Public Projects
 
----
+| Project | Focus | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **KnowTrace-Workflow** | Traceable AI knowledge workflow with version-bound runs, evidence snapshots, and human review gates | Next.js · TypeScript · Go · PostgreSQL · Docker | [Repo](https://github.com/Yotoha0303/KnowTrace-Workflow) · [Demo](https://knowtrace-workflow.vercel.app) |
+| **go-order-management-system** | Order and inventory consistency with user-scoped idempotency, Redis Lua reservation, outbox, and RabbitMQ TTL/DLX | Go · Gin · MySQL · Redis · RabbitMQ | [Repo](https://github.com/Yotoha0303/go-order-management-system) · [Demo](https://go-order-management-system.vercel.app/) |
+| **go-user-system** | Self-hostable authentication service with refresh rotation, session revocation, replay detection, RBAC, and rate limiting | Go · Gin · MySQL · Redis · React · K8s | [Repo](https://github.com/Yotoha0303/go-user-system) |
+| **crossborder-margin-guard** | Local offline multi-platform SKU profit calculator (Amazon / TikTok / Temu) with no store API authorization required | Python | [Repo](https://github.com/Yotoha0303/crossborder-margin-guard) |
+| **go-order-management-system-cloudnative-lab** | Cloud-native delivery and failure-drill lab covering Saga compensation, Kubernetes manifests, observability, and restore drills | Go · RabbitMQ · Kubernetes · Prometheus · OTel | [Repo](https://github.com/Yotoha0303/go-order-management-system-cloudnative-lab) |
+| **QA_Automation_Architecture** | Containerized QA runtime combining API, browser, performance tests, and Allure reporting | Python · Pytest · Playwright · k6 · Docker | [Repo](https://github.com/Yotoha0303/QA_Automation_Architecture) |
 
-## Tech Stack
+- **Organization Collaboration:** [NeutrinoGroup/koliance](https://github.com/NeutrinoGroup/koliance) (frontend integration, Go event-processing recovery, RPC resilience, and CI checks)
+- **Linux Utility:** [omarchy-adapter](https://github.com/Yotoha0303/omarchy-adapter) (GUI app installer and Wayland/Hyprland adapter for Arch / Omarchy)
 
-### Backend
-- Go
-- Gin
-- GORM
-- RESTful API
-- Java / Spring (basic)
+## Core Stack
 
-### Database & Cache
-- MySQL
-- Redis
-- Transaction handling
-- Basic index design
-- Table schema design
+- **Backend & Data:** Go · Gin · GORM · PostgreSQL · MySQL · Redis · RabbitMQ
+- **Frontend & Tooling:** TypeScript · Next.js · React · Tailwind CSS · Python
+- **Testing & Delivery:** Go testing · Pytest · Playwright · k6 · Docker · Kubernetes · GitHub Actions · Prometheus / Grafana
 
-### Engineering Practices
-- Layered architecture: handler / service / dao / model
-- Unified response structure
-- Business error code design
-- Configuration management
-- Service-layer testing
-- REST Client API self-testing
-- Docker Compose (basic)
-- Git / GitHub
+## Contact
 
----
-
-## Featured Projects
-
-### 1. go-order-inventory
-
-A lightweight order and inventory management system built with **Go + Gin + GORM + MySQL + Redis**.
-
-It covers core business flows including product management, inventory initialization, stock logs, order creation, payment, completion, cancellation, and inventory rollback.
-
-Key features:
-- Product create/query/on-sale/off-sale operations
-- Inventory initialization and manual stock increase
-- Stock log records
-- Order create/query/pay/complete/cancel flows
-- Inventory rollback after order cancellation
-- Redis product detail caching
-- Unified business error code and response structure
-- Service-layer tests and REST Client API self-testing
-
-Repository: [go-order-inventory](https://github.com/Yotoha0303/go-order-inventory)
-
-### 2. go-user-system
-
-A user authentication system built with **Go + Gin + GORM + MySQL**, focused on backend fundamentals and engineering layering.
-
-Key features:
-- User registration
-- User login
-- bcrypt password hashing
-- JWT authentication
-- User profile query
-- Layered architecture: handler / service / dao / model
-- Unified response structure
-
-Repository: [go-user-system](https://github.com/Yotoha0303/go-user-system)
-
----
-
-## Current Learning Focus
-
-- Go backend project structure
-- MySQL schema design and transaction handling
-- Redis caching and cache invalidation strategies
-- Service-layer business testing
-- Business error codes and unified response design
-- API docs and README writing
-- Docker Compose local development setup
-- Project walkthrough and interview communication
-
----
-
-## Engineering Principles
-
-- Understand business rules before design
-- Design schema and APIs around actual workflows
-- Prioritize transaction consistency for multi-table writes and state transitions
-- Test both success and failure paths
-- Keep API, code, tests, and docs aligned
-- Avoid overengineering in lightweight projects while keeping room for evolution
+For technical discussion or bounded engineering collaboration, open an [Issue](https://github.com/Yotoha0303/Yotoha0303/issues/new) with problem context, constraints, and acceptance criteria.

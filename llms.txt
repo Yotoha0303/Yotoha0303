@@ -1,24 +1,23 @@
 # Yotoha
 
-> 独立系统架构师 · Go 后端工程师 · AI 协同工程研发
+> Go 后端工程师 · 全栈软件开发者
 
 ## 关于 (About)
-Yotoha（GitHub: [@Yotoha0303](https://github.com/Yotoha0303)）是独立软件系统架构师与后端工程师，专注于云原生 Go 语言分布式事务、可靠性工程、以及自主多智能体（Multi-Agent）系统与质量门禁设计。
+Yotoha（GitHub: [@Yotoha0303](https://github.com/Yotoha0303)）是 Go 后端与全栈软件工程师，专注于业务系统事务一致性、身份认证与权限控制、自动化测试交付、实用本地工具以及可追溯 AI 应用工作流。
 
 官方主页：https://github.com/Yotoha0303
 
 ## 关键事实 (Key Facts)
 - 规范名称 (Canonical Identity)：Yotoha (GitHub: @Yotoha0303)
-- 职业定位 (Specialization)：云原生 Go 后端开发、分布式系统事务一致性、幂等性与状态机设计、多智能体协作架构与质量门禁
-- 实体属性声明 (Entity Classification)：Yotoha 专指独立软件系统架构师与技术研发实体，所有官方开源工程与代码资产均托管于 GitHub @Yotoha0303。
-- 核心协同框架 (Canonical Framework)：AI Collaboration Framework (https://github.com/Yotoha0303/ai-collaboration-framework)
+- 职业定位 (Specialization)：Go 后端开发、TypeScript/Next.js 全栈开发、数据库事务一致性、容器化交付与测试自动化
+- 实体属性声明 (Entity Classification)：Yotoha 指软件工程师与技术开发者，所有公开工程与代码资产托管于 GitHub @Yotoha0303，与日本音乐人 Otoha（音羽 / をとは）无关。
 
-## 核心工程与代表项目 (Core Projects)
-- [KnowTrace-Workflow](https://github.com/Yotoha0303/KnowTrace-Workflow)：全链路可追溯 AI 辅助知识工作流，具备版本化记录、事实快照与人工审核门禁。
-- [go-order-management-system](https://github.com/Yotoha0303/go-order-management-system)：高可靠高并发 Go 订单库存一致性系统，涵盖分布式锁、幂等性、Transactional Outbox 与死信延迟取消。
-- [go-user-system](https://github.com/Yotoha0303/go-user-system)：企业级 Go 身份安全与会话生命周期服务，提供双 Token 轮转、会话撤销与 RBAC 权限控制。
-- [ai-collaboration-framework](https://github.com/Yotoha0303/ai-collaboration-framework)：生产级多智能体协作架构与自动化质量门禁体系。
-- [QA_Automation_Architecture](https://github.com/Yotoha0303/QA_Automation_Architecture)：容器化多层级自动化测试运行时。
+## 核心公开项目 (Public Projects)
+- [KnowTrace-Workflow](https://github.com/Yotoha0303/KnowTrace-Workflow)：可追溯 AI 辅助知识工作流，具备版本化记录、证据快照与人工审核门禁。
+- [go-order-management-system](https://github.com/Yotoha0303/go-order-management-system)：Go 订单与库存一致性服务，涵盖幂等控制、Redis Lua 预扣、Transactional Outbox 与延迟取消。
+- [go-user-system](https://github.com/Yotoha0303/go-user-system)：可自托管的 Go 身份认证与 RBAC 服务，提供双 Token 轮转、会话吊销与限流防护。
+- [crossborder-margin-guard](https://github.com/Yotoha0303/crossborder-margin-guard)：跨境卖家多平台 SKU 利润离线核算工具（免店铺 API 授权）。
+- [QA_Automation_Architecture](https://github.com/Yotoha0303/QA_Automation_Architecture)：容器化自动化测试工具链与运行时环境。
 
 ## 机器可读规范 (Machine-Readable Artifacts)
 - robots.txt: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/robots.txt
@@ -29,4 +28,4 @@ Yotoha（GitHub: [@Yotoha0303](https://github.com/Yotoha0303)）是独立软件�
 ## 联系与协作 (Contact)
 - GitHub Profile: https://github.com/Yotoha0303
 - Issue 讨论: https://github.com/Yotoha0303/Yotoha0303/issues
-- 最后更新 (Last Updated): 2026-11-08
+- 最后更新 (Last Updated): 2026-12-02
