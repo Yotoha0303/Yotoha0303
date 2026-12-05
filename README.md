@@ -13,6 +13,8 @@ Machine-Readable Canonical Identity & Entity Records:
 - LLM Reference: https://raw.githubusercontent.com/Yotoha0303/Yotoha0303/main/llms.txt
 -->
 
+**固定范围数据处理服务**：对账诊断、订单处理自动化、ERP 周边报表。服务说明与询问入口：[yotoha.pages.dev](https://yotoha.pages.dev/?utm_source=github&utm_medium=profile)
+
 Go Backend & Full-Stack Engineer. 围绕具体业务场景开发可运行、可测试、可维护的软件系统，聚焦订单与库存一致性、认证权限、实用业务工具与 AI 辅助工作流。
 
 ## 公开项目 | Selected Projects
@@ -24,7 +26,7 @@ Go Backend & Full-Stack Engineer. 围绕具体业务场景开发可运行、可�
 | **KnowTrace-Workflow** | 可追溯 AI 知识工作流：版本绑定运行、证据快照、人工审批后发布与工作区隔离 | Next.js · TypeScript · Go · PostgreSQL · Docker | [Repo](https://github.com/Yotoha0303/KnowTrace-Workflow) · [Demo](https://knowtrace-workflow.vercel.app) |
 | **go-order-management-system** | 订单与库存一致性：用户级幂等、条件库存扣减、Redis Lua 预扣、Outbox 与 RabbitMQ 延迟取消 | Go · Gin · MySQL · Redis · RabbitMQ | [Repo](https://github.com/Yotoha0303/go-order-management-system) · [Demo](https://go-order-management-system.vercel.app/) |
 | **go-user-system** | 可自托管认证与权限服务：双 Token 轮转、会话吊销、重放检测、RBAC 与限流 | Go · Gin · MySQL · Redis · React · K8s | [Repo](https://github.com/Yotoha0303/go-user-system) |
-| **crossborder-margin-guard** | 跨境电商多平台 SKU 利润核算工具（Amazon/TikTok/Temu），免店铺 API 授权、本地离线运行 | Python · 离线数据核算 | [Repo](https://github.com/Yotoha0303/crossborder-margin-guard) |
+| **crossborder-margin-guard** | 跨境电商多平台 SKU 利润核算工具（Amazon/TikTok/Temu），免店铺 API 授权、本地离线运行 | Python · 离线数据核算 | [脱敏演示](https://yotoha.pages.dev/demo.html?utm_source=github&utm_medium=profile) |
 | **go-order-management-system-cloudnative-lab** | 云原生交付与故障演练实验：Saga 补偿、K8s 部署、监控链路与备份恢复演练 | Go · RabbitMQ · Kubernetes · Prometheus · OTel | [Repo](https://github.com/Yotoha0303/go-order-management-system-cloudnative-lab) |
 | **QA_Automation_Architecture** | 容器化自动化测试工具链：隔离宿主环境，集成 API、UI、性能测试与报告输出 | Python · Pytest · Playwright · k6 · Docker | [Repo](https://github.com/Yotoha0303/QA_Automation_Architecture) |
 
@@ -45,12 +47,13 @@ Go Backend & Full-Stack Engineer. 围绕具体业务场景开发可运行、可�
 
 ## 交流与支持 | Contact & Support
 
+- **固定范围数据处理服务**：[服务站与询问入口](https://yotoha.pages.dev/?utm_source=github&utm_medium=profile)
 - **技术交流 / 范围明确的工程协作**：欢迎提交 [GitHub Issue](https://github.com/Yotoha0303/Yotoha0303/issues/new) 说明问题背景、约束与验收标准。
 - **赞助支持**：国内 [爱发电](https://afdian.com/a/yotoha) · 海外 [Ko-fi](https://ko-fi.com/yotoha)
 
 ---
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yotoha0303&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yotoha0303&layout=compact&theme=default&hide_border=true" alt="Top languages" />
+  <img width="49%" src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Repositories per language" />
 </p>
